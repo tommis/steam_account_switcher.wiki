@@ -6,7 +6,7 @@
     - *minimize* (default)
     - *close*
     - *minimize_tray*
-    - leave empty for nothing
+    - *nothing* or doesn't match any value
 - `"theme"` values:
     - *dark* (default)
     - *light*
