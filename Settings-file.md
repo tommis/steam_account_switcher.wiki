@@ -16,6 +16,13 @@
     - *large*
 - `"show_avatars"` *boolean* true by default
 - `"use_systemtray"` *boolean* true by default
+- `"shortcuts"` object
+    - Possible values
+        - `set_size_small`
+        - `set_size_medium`
+        - `set_size_large`
+        - `quit`
+        - `login_highlighted` default "enter"
 - `"users"` object
     - `login_name` the unique name you use for login
         - `comment` free text to display in list
